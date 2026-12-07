@@ -8,23 +8,12 @@ Website gồm sáu trang HTML, có thanh điều hướng và nhận diện hìn
 
 | Trang | Tệp | Nội dung và tính năng giao diện |
 |---|---|---|
-| Trang chủ | `html/trangchu.html` | 
-    Banner cửa hàng; phần giới thiệu nguyên liệu, cam kết không chất bảo quản và giao hàng; khu vực sản phẩm bán chạy và sản phẩm mới với slider tự chạy; giới thiệu combo detox nổi bật. |
-
-| Giới thiệu | `html/gioithieu.html` | 
-    Câu chuyện thương hiệu, thông điệp về nước ép nguyên chất/ép lạnh và nội dung minh họa cách chọn nho, chuối, xoài. |
-
-| Sản phẩm | `html/sanpham.html` | 
-    Thực đơn dạng thẻ sản phẩm, giá và ảnh; lọc theo nhóm; khu vực nêu ưu điểm của cửa hàng; slider sản phẩm bán chạy. |
-
-| Giỏ hàng | `html/giohang.html` | 
-    Bảng sản phẩm mẫu, đơn giá, số lượng, thành tiền, tổng tiền và nút đi tới trang thanh toán. |
-
-| Thanh toán | `html/thanhtoan.html` | 
-    Tóm tắt đơn mẫu; biểu mẫu thông tin nhận hàng; khu vực mã giảm giá, phí vận chuyển, tổng cộng và lựa chọn phương thức thanh toán COD/chuyển khoản. |
-    
-| Liên hệ | `html/lienhe.html` | 
-    Thông tin điện thoại, Zalo/WhatsApp, email, địa chỉ cửa hàng; bản đồ Google Maps nhúng; biểu mẫu liên hệ. |
+| Trang chủ | `html/trangchu.html` | Banner cửa hàng; phần giới thiệu nguyên liệu, cam kết không chất bảo quản và giao hàng; khu vực sản phẩm bán chạy và sản phẩm mới với slider tự chạy; giới thiệu combo detox nổi bật. |
+| Giới thiệu | `html/gioithieu.html` | Câu chuyện thương hiệu, thông điệp về nước ép nguyên chất/ép lạnh và nội dung minh họa cách chọn nho, chuối, xoài. |
+| Sản phẩm | `html/sanpham.html` | Thực đơn dạng thẻ sản phẩm, giá và ảnh; lọc theo nhóm; khu vực nêu ưu điểm của cửa hàng; slider sản phẩm bán chạy. |
+| Giỏ hàng | `html/giohang.html` | Bảng sản phẩm mẫu, đơn giá, số lượng, thành tiền, tổng tiền và nút đi tới trang thanh toán. |
+| Thanh toán | `html/thanhtoan.html` | Tóm tắt đơn mẫu; biểu mẫu thông tin nhận hàng; khu vực mã giảm giá, phí vận chuyển, tổng cộng và lựa chọn phương thức thanh toán COD/chuyển khoản. |
+| Liên hệ | `html/lienhe.html` | Thông tin điện thoại, Zalo/WhatsApp, email, địa chỉ cửa hàng; bản đồ Google Maps nhúng; biểu mẫu liên hệ. |
 
 ### Danh mục sản phẩm
 
