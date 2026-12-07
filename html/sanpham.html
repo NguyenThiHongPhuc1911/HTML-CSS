@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <link rel="stylesheet" href="../css/trangchu.css">
+    <link rel="stylesheet" href="../css/sanpham.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sản Phẩm - Amy Fruit</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+            <a href="trangchu.html" class="logo">
+                <img src="../images/logo1-removebg-preview.png" alt="Logo Amy Fruit">
+            </a>
+            <ul class="nav-menu">
+                <li><a href="trangchu.html">Trang chủ</a></li>
+                <li><a href="gioithieu.html">Giới thiệu</a></li>
+                <li><a href="sanpham.html" class="active">Sản Phẩm</a></li>
+                <li><a href="giohang.html">Giỏ Hàng</a></li>
+                <li><a href="lienhe.html">Liên hệ</a></li>
+
+            </ul>
+        </div>
+    </header>
+
+    <div class="banner">
+        <img src="../images/banners/sanpham.png" alt="">
+    </div>
+
+
+    <div class="container">
+
+
+        <section>
+            <div style="text-align: center; margin-bottom: 30px;" class="bestSeller">
+                <h2 style="color: #ff8c00; font-size: 28px; text-transform: uppercase;">Thực Đơn Của Chúng Tôi</h2>
+                <p>Khám phá thế giới hương vị tươi mới từ thiên nhiên</p>
+            </div>
+
+            <div class="category-filter">
+                <button class="filter-btn active-filter" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="juice">Juice</button>
+                <button class="filter-btn" data-filter="jam">Jam</button>
+                <button class="filter-btn" data-filter="dried">Dried</button>
+                <button class="filter-btn" data-filter="cream">Cream</button>
+                <button class="filter-btn" data-filter="kombucha">Kombucha</button>
+            </div>
+
+            <div class="product-grid-4col" id="product-container">
+                <div class="prod-card item-box" data-category="juice">
+                    <img src="../images/products/juice/juice12.png" alt="">
+                    <h3>Nước Ép Cam Tươi</h3>
+                    <p class="price">45.000 VNĐ</p>
+                    <a href="#" class="btn-add">Thêm vào giỏ</a>
+                </div>
+                <div class="prod-card item-box" data-category="juice">
+                    <img src="../images/products/juice/juice14.png" alt="">
+                    <h3>Nước Ép Táo Xanh</h3>
+                    <p class="price">40.000 VNĐ</p>
+                    <a href="#" class="btn-add">Thêm vào giỏ</a>
+                </div>
+
+                <div class="prod-card item-box" data-category="jam">
+                    <img src="../images/products/jam/jam_mutdautay.png" alt="">
+                    <h3>Mứt Dâu Tây</h3>
+                    <p class="price">85.000 VNĐ</p>
+                    <a href="#" class="btn-add">Thêm vào giỏ</a>
+                </div>
+                <div class="prod-card item-box" data-category="jam">
+                    <img src="../images/products/jam/jam_mutdaohuuco.png" alt="">
+                    <h3>Mứt Đào Hữu Cơ</h3>
+                    <p class="price">90.000 VNĐ</p>
+                    <a href="#" class="btn-add">Thêm vào giỏ</a>
+                </div>
+
+                <div class="prod-card item-box" data-category="dried">
+                    <img src="../images/products/dried/dried_nhoden.png" alt="">
+                    <h3>Nho Đen Sấy Khô</h3>
+                    <p class="price">60.000 VNĐ</p>
+                    <a href="#" class="btn-add">Thêm vào giỏ</a>
+                </div>
+                <div class="prod-card item-box" data-category="dried">
+                    <img src="../images/products/dried/dried_chuoi.png" alt="">
+                    <h3>Chuối Sấy Giòn</h3>
+                    <p class="price">45.000 VNĐ</p>
+                    <a href="#" class="btn-add">Thêm vào giỏ</a>
+                </div>
+
+                <div class="prod-card item-box" data-category="cream">
+                    <img src="../images/products/cream/cream_vietquoc.png" alt="">
+                    <h3>Kem Sorbet Việt Quất</h3>
+                    <p class="price">55.000 VNĐ</p>
+                    <a href="#" class="btn-add">Thêm vào giỏ</a>
+                </div>
+
+                <div class="prod-card item-box" data-category="kombucha">
+                    <img src="../images/products/kombucha/kombucha_vaihoahong.png" alt="">
+                    <h3>Kombucha Vải Hoa Hồng</h3>
+                    <p class="price">75.000 VNĐ</p>
+                    <a href="#" class="btn-add">Thêm vào giỏ</a>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div style="text-align: center; margin-bottom: 40px;" class="bestSeller">
+                <h2 style="color: #ff8c00; font-size: 28px; text-transform: uppercase;">Vì Sao Chọn Amy Fruit?</h2>
+            </div>
+
+            <div class="feature-3col-container">
+                <div class="feature-col-text">
+                    <div class="feature-row">
+                        <h4>100% Trái Cây Hữu Cơ</h4>
+                        <p>Thu hoạch trực tiếp từ nông trại đạt chuẩn GlobalGAP.</p>
+                    </div>
+                    <div class="feature-row">
+                        <h4>Công Nghệ Ép Lạnh</h4>
+                        <p>Giữ lại tới 98% vitamin, khoáng chất và enzyme tự nhiên.</p>
+                    </div>
+                    <div class="feature-row">
+                        <h4>Không Thêm Đường</h4>
+                        <p>Vị ngọt hoàn toàn nguyên bản từ trái cây tươi chín mọng.</p>
+                    </div>
+                    <div class="feature-row">
+                        <h4>Chai Thủy Tinh An Toàn</h4>
+                        <p>Bảo vệ môi trường và giữ nguyên hương vị trọn vẹn nhất.</p>
+                    </div>
+                </div>
+
+                <div class="feature-center-img">
+                    <img src="../images/products/sanphamm.jpg" alt="Lợi ích sản phẩm">
+                </div>
+
+                <div class="feature-col-text right-align">
+                    <div class="feature-row">
+                        <h4>Giao Hàng Siêu Tốc</h4>
+                        <p>Nhận ngay nước ép tươi mát tận tay chỉ trong vòng 30 phút.</p>
+                    </div>
+                    <div class="feature-row">
+                        <h4>Menu Đa Dạng</h4>
+                        <p>Hơn 50+ lựa chọn từ Nước ép, Sinh tố đến Trà Kombucha.</p>
+                    </div>
+                    <div class="feature-row">
+                        <h4>Chứng Nhận ATVSTP</h4>
+                        <p>Quy trình sản xuất khép kín, an toàn tuyệt đối cho sức khỏe.</p>
+                    </div>
+                    <div class="feature-row">
+                        <h4>Tư Vấn Dinh Dưỡng</h4>
+                        <p>Hỗ trợ lên lộ trình Detox thanh lọc cơ thể phù hợp với bạn.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div style="text-align: center; max-width: 700px; margin: 0 auto 30px;" class="bestSeller">
+                <h2 style="color: #ff8c00; font-size: 28px; text-transform: uppercase;">Sản Phẩm Bán Chạy</h2>
+                <p>Khám phá những hương vị được yêu thích nhất tại cửa hàng.</p>
+            </div>
+
+            <div class="slider-wrapper" id="bestseller-slider" style="overflow: hidden;">
+                <div class="slider-track" style="display: flex; gap: 20px;">
+                    <div class="product-card" style="min-width: 250px;">
+                        <img src="../images/products/juice/juice12.png" class="img-popout" alt="Nước Cam"
+                            style="width: 50%;">
+                        <h3 style="text-align: center; margin: 10px 0;">Nước Ép Cam Tươi</h3>
+                        <p class="price" style="text-align: center; color: red;">45.000 VNĐ</p>
+                    </div>
+                    <div class="product-card" style="min-width: 250px;">
+                        <img src="../images/products/juice/juice13.png" class="img-popout" alt="Nước Dâu"
+                            style="width: 50%;">
+                        <h3 style="text-align: center; margin: 10px 0;">Nước Ép Dâu Tây</h3>
+                        <p class="price" style="text-align: center; color: red;">55.000 VNĐ</p>
+                    </div>
+                    <div class="product-card" style="min-width: 250px;">
+                        <img src="../images/products/juice/juice14.png" class="img-popout" alt="Nước Táo"
+                            style="width: 50%;">
+                        <h3 style="text-align: center; margin: 10px 0;">Nước Ép Táo Xanh</h3>
+                        <p class="price" style="text-align: center; color: red;">40.000 VNĐ</p>
+                    </div>
+                    <div class="product-card" style="min-width: 250px;">
+                        <img src="../images/products/juice/juice15.png" class="img-popout" alt="Nước Dứa"
+                            style="width: 50%;">
+                        <h3 style="text-align: center; margin: 10px 0;">Nước Ép Thơm (Dứa)</h3>
+                        <p class="price" style="text-align: center; color: red;">35.000 VNĐ</p>
+                    </div>
+                    <div class="product-card" style="min-width: 250px;">
+                        <img src="../images/products/juice/juice16.png" class="img-popout" alt="Nước Lựu"
+                            style="width: 50%;">
+                        <h3 style="text-align: center; margin: 10px 0;">Nước Ép Lựu Đỏ</h3>
+                        <p class="price" style="text-align: center; color: red;">60.000 VNĐ</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-left">
+                <h3>AmyFruit - Nước Ép Nguyên Chất</h3>
+                <p><strong>Địa chỉ:</strong> 123 Đường ABC, Quận Tân Phú, TP. HCM</p>
+                <p><strong>Điện thoại:</strong> 0123 456 789</p>
+                <p><strong>Email:</strong> lienhe@amyfruit.com</p>
+            </div>
+            <div class="footer-right">
+                <h4>Kết nối với chúng tôi</h4>
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Instagram</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        $(document).ready(function () {
+
+            // 1. CHỨC NĂNG LỌC SẢN PHẨM (FILTER)
+            $('.filter-btn').click(function () {
+                // Đổi class active cho nút được bấm
+                $('.filter-btn').removeClass('active-filter');
+                $(this).addClass('active-filter');
+
+                // Lấy giá trị data-filter (all, juice, jam...)
+                var filterValue = $(this).attr('data-filter');
+
+                // Logic ẩn/hiện sản phẩm
+                if (filterValue == 'all') {
+                    // Nếu là 'all' thì hiện tất cả bằng hiệu ứng mờ (fadeIn)
+                    $('.item-box').fadeIn('slow');
+                } else {
+                    // Ẩn tất cả đi
+                    $('.item-box').hide();
+                    // Chỉ hiện những phần tử có data-category khớp với giá trị nút bấm
+                    $('.item-box[data-category="' + filterValue + '"]').fadeIn('slow');
+                }
+            });
+
+            // 2. CHỨC NĂNG SLIDER BEST SELLER (Tái sử dụng từ trang chủ)
+            function autoSlider(sliderId) {
+                setInterval(function () {
+                    // Animate trượt sang trái (250px thẻ + 20px gap = 270px)
+                    $(sliderId + ' .slider-track').animate({ 'marginLeft': '-270px' }, 800, function () {
+                        // Đẩy phần tử đầu xuống cuối
+                        $(this).find('.product-card:first').appendTo(this);
+                        // Reset margin
+                        $(this).css('marginLeft', '0');
+                    });
+                }, 3000);
+            }
+
+            autoSlider('#bestseller-slider');
+        });
+    </script>
+
+</body>
+
+</html>

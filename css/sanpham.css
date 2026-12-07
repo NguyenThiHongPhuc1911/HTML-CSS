@@ -1,0 +1,228 @@
+/* 1. Header */
+ header {
+     background: rgba(255, 255, 255, 0.15);
+     backdrop-filter: blur(15px);
+     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+     position: sticky;
+     top: 0;
+     z-index: 100;
+ }
+
+ .header-content {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding: 15px 20px;
+     max-width: 1200px;
+     margin: 0 auto;
+ }
+
+ .logo {
+     width: 10%;
+     height: 5%;
+ }
+
+ .nav-menu {
+     list-style: none;
+     display: flex;
+     gap: 25px;
+ }
+
+ .nav-menu a {
+     text-decoration: none;
+     color: #CC0000;
+     font-weight: 500;
+     transition: color 0.3s;
+     font-family: 'Times New Roman', Times, serif;
+     font-size: 100%;
+ }
+
+ .nav-menu a:hover {
+     color: #990000;
+     font-size: 90%;
+ }
+
+ .nav-menu a.active {
+     color: #990000;
+     font-weight: bold;
+     border-bottom: 2px solid #990000;
+     padding-bottom: 5px;
+ }
+
+ body {
+    background: #fdfdfd;
+    color: #333;
+    line-height: 1.6;
+    width: 100%;
+    max-width: 100vw;
+    overflow-x: hidden;
+    margin: 0 auto;
+}
+
+/* 2. Banner */
+.banner {
+    width: 1200px;
+    max-width: 100%;
+    height: 670px;
+    margin: 0 auto;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+ /* --- CSS DÀNH RIÊNG CHO TRANG SẢN PHẨM --- */
+ .category-filter {
+     display: flex;
+     justify-content: center;
+     flex-wrap: wrap;
+     gap: 15px;
+     margin-bottom: 40px;
+ }
+
+ .filter-btn {
+     padding: 10px 25px;
+     border: 2px solid #ff8c00;
+     background: #fff;
+     color: #333;
+     font-size: 16px;
+     font-weight: bold;
+     border-radius: 30px;
+     cursor: pointer;
+     text-transform: uppercase;
+     transition: all 0.3s ease;
+ }
+
+ .filter-btn:hover,
+ .filter-btn.active-filter {
+     background-color: #ff8c00;
+     color: #2C3947;
+ }
+
+ .product-grid-4col {
+     display: grid;
+     grid-template-columns: repeat(4, 1fr);
+     gap: 25px;
+     margin-bottom: 60px;
+     padding: 0 20px;
+ }
+
+ .prod-card {
+     background: rgba(255, 255, 255, 0.9);
+     border-radius: 10px;
+     padding: 15px;
+     text-align: center;
+     box-shadow: 2px 4px 15px rgba(0, 0, 0, 0.1);
+     transition: transform 0.3s ease;
+ }
+
+ .prod-card:hover {
+     transform: translateY(-5px);
+     box-shadow: 2px 8px 20px rgba(0, 0, 0, 0.15);
+ }
+
+ .prod-card img {
+     width: 100%;
+     height: 250px;
+     object-fit: cover;
+     border-radius: 8px;
+     margin-bottom: 15px;
+ }
+
+ .prod-card h3,
+ .prod-card p,
+ .prod-card a {
+     font-family: 'Times New Roman', Times, serif;
+     font-size: 18px;
+     color: #2C3947;
+     margin-bottom: 10px;
+ }
+
+ .prod-card .price {
+     color: #e74c3c;
+     font-weight: bold;
+     font-size: 16px;
+     margin-bottom: 15px;
+ }
+
+ .prod-card .btn-add {
+     display: inline-block;
+     padding: 8px 20px;
+     background: #ff8c00;
+     color: #2C3947;
+     text-decoration: none;
+     border-radius: 5px;
+     font-size: 14px;
+ }
+
+ .feature-3col-container {
+     display: grid;
+     grid-template-columns: 1fr 1.5fr 1fr;
+     gap: 30px;
+     align-items: center;
+     background: rgba(255, 255, 255, 0.9);
+     padding: 40px;
+     border-radius: 15px;
+     margin: 0 20px 60px;
+     box-shadow: 2px 4px 15px rgba(0, 0, 0, 0.1);
+ }
+
+ .feature-col-text {
+     display: flex;
+     flex-direction: column;
+     gap: 20px;
+ }
+
+ .feature-row {
+     text-align: right;
+ }
+
+ .feature-col-text.right-align .feature-row {
+     text-align: left;
+ }
+
+ .feature-row h4 {
+     color: #ff8c00;
+     margin-bottom: 5px;
+     font-size: 25px;
+     font-family: 'Times New Roman', Times, serif;
+ }
+
+ .feature-row p {
+     font-family: 'Times New Roman', Times, serif;
+     font-size: 18px;
+     color: #2C3947;
+     line-height: 1.4;
+ }
+
+ .feature-center-img img {
+     width: 100%;
+     border-radius: 50%;
+     will-change: transform; /* Tối ưu hoá animation */
+     animation: float 4s ease-in-out infinite;
+ }
+
+ @keyframes float {
+     0% { transform: translateY(0px); }
+     50% { transform: translateY(-15px); }
+     100% { transform: translateY(0px); }
+ }
+
+ @media (max-width: 992px) {
+     .product-grid-4col { grid-template-columns: repeat(2, 1fr); }
+     .feature-3col-container {
+         grid-template-columns: 1fr;
+         text-align: center !important;
+     }
+     .feature-row,
+     .feature-col-text.right-align .feature-row {
+         text-align: center;
+     }
+ }
+
+ @media (max-width: 576px) {
+     .product-grid-4col { grid-template-columns: 1fr; }
+ }

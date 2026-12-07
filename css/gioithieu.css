@@ -1,0 +1,331 @@
+* {
+     box-sizing: border-box;
+     margin: 0;
+     padding: 0;
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ }
+
+ body {
+     background: #fdfdfd;
+     color: #333;
+     line-height: 1.6;
+     width: 100%;
+     max-width: 100vw;
+     overflow-x: hidden;
+     margin: 0 auto;
+ }
+
+ .container {
+     max-width: 1200px;
+     margin: 0 auto;
+     padding: 0 20px;
+ }
+
+ img {
+     max-width: 100%;
+     display: block;
+ }
+
+ section {
+     margin-bottom: 60px;
+     padding-top: 40px;
+ }
+
+ h2 {
+     text-align: center;
+     margin-bottom: 40px;
+     color: #ff8c00;
+     font-size: 28px;
+     text-transform: uppercase;
+     text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+ }
+
+ /* 1. Header */
+ header {
+     background: rgba(255, 255, 255, 0.15);
+     backdrop-filter: blur(15px);
+     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+     position: sticky;
+     top: 0;
+     z-index: 100;
+ }
+
+ .header-content {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding: 15px 20px;
+     max-width: 1200px;
+     margin: 0 auto;
+ }
+
+ .logo {
+     width: 10%;
+     height: 5%;
+ }
+
+ .nav-menu {
+     list-style: none;
+     display: flex;
+     gap: 25px;
+ }
+
+ .nav-menu a {
+     text-decoration: none;
+     color: #CC0000;
+     font-weight: 500;
+     transition: color 0.3s;
+     font-family: 'Times New Roman', Times, serif;
+     font-size: 100%;
+ }
+
+ .nav-menu a:hover {
+     color: #990000;
+     font-size: 90%;
+ }
+
+ .nav-menu a.active {
+     color: #990000;
+     font-weight: bold;
+     border-bottom: 2px solid #990000;
+     padding-bottom: 5px;
+ }
+
+ /* 2. Banner */
+ .banner {
+     width: 1200px;
+     max-width: 100%;
+     height: 670px;
+     margin: 0 auto;
+ }
+
+ .banner img {
+     width: 100%;
+     height: 100%;
+     object-fit: cover;
+     display: block;
+ }
+
+ /* 7. Footer */
+ footer {
+     background: #2c3e50;
+     color: #ecf0f1;
+     padding: 40px 20px;
+     margin-top: 60px;
+ }
+
+ .footer-content {
+     display: flex;
+     justify-content: space-between;
+     max-width: 1200px;
+     margin: 0 auto;
+     flex-wrap: wrap;
+     gap: 20px;
+ }
+
+ .footer-left h3 {
+     color: #ff8c00;
+     margin-bottom: 15px;
+     font-family: 'Times New Roman', Times, serif;
+     font-size: 24px
+ }
+
+ .footer-left p,
+ .footer-left strong {
+     margin-bottom: 8px;
+     font-family: 'Times New Roman', Times, serif;
+ }
+
+ .footer-right h4 {
+     margin-bottom: 15px;
+     color: #ff8c00;
+     font-family: 'Times New Roman', Times, serif;
+     font-size: 20px;
+ }
+
+ .social-links {
+     display: flex;
+     gap: 15px;
+ }
+
+ .social-links a {
+     color: #bdc3c7;
+     text-decoration: none;
+     font-size: 16px;
+     border: 1px solid #bdc3c7;
+     padding: 8px 15px;
+     border-radius: 5px;
+     transition: 0.3s;
+     font-family: 'Times New Roman', Times, serif;
+ }
+
+ .social-links a:hover {
+     background: #ff8c00;
+     color: #fff;
+     border-color: #ff8c00;
+ }
+
+ /* --- CSS BỐ CỤC GIỚI THIỆU --- */
+ .about-intro {
+     text-align: center;
+     max-width: 800px;
+     margin: 0 auto 50px;
+ }
+
+ .about-intro p {
+     font-size: 18px;
+     color: #2C3947;
+     /* Bỏ text-shadow cho p */
+ }
+
+ .scattered-container {
+     position: relative;
+     max-width: 900px;
+     margin: 0 auto;
+     padding: 40px;
+     background-color: #2C3947;
+     border-radius: 20px;
+     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+     background-image: radial-gradient(circle, #ffffff 0%, #fcfcfc 100%);
+ }
+
+ .fruit-row {
+     display: flex;
+     align-items: center;
+     margin-bottom: 40px;
+     gap: 30px;
+ }
+
+ .text-box {
+     max-width: 320px;
+ }
+
+ .text-box h4 {
+     color: #ff8c00;
+     font-family: 'Times New Roman', Times, serif;
+     font-size: 30px;
+     margin-bottom: 8px;
+ }
+
+ .text-box p {
+     color: #2C3947;
+     font-size: 15px;
+     line-height: 1.5;
+ }
+
+ .fruit-icon {
+     font-size: 100px;
+     line-height: 1;
+     filter: drop-shadow(5px 10px 15px rgba(0, 0, 0, 0.15));
+     transition: transform 0.3s ease;
+ }
+
+ .fruit-icon:hover {
+     transform: scale(1.1) rotate(5deg);
+ }
+
+ .align-left {
+     justify-content: flex-start;
+     padding-left: 5%;
+ }
+
+ .align-right {
+     justify-content: flex-end;
+     padding-right: 5%;
+     flex-direction: row-reverse;
+ }
+
+ .align-right .text-box {
+     text-align: right;
+ }
+
+ .align-center {
+     justify-content: center;
+     flex-direction: column;
+     text-align: center;
+     gap: 15px;
+     margin-top: 20px;
+ }
+
+ .mt-minus {
+     margin-top: -30px;
+ }
+
+ .mt-plus {
+     margin-top: 30px;
+ }
+
+ @media (max-width: 768px) {
+     .fruit-row {
+         flex-direction: column !important;
+         text-align: center !important;
+         gap: 15px;
+         margin-bottom: 50px;
+     }
+
+     .align-right .text-box {
+         text-align: center;
+     }
+ }
+
+ /* --- LỚP 1: KHỐI CHỨA ẢNH NỀN --- */
+ .glass-section {
+     background-image: url('../images/background/Quality\ Restoration-Blurry\ Photos-nen_gioithieu.jpeg');
+     background-size: cover;
+     background-position: center;
+     /* Bỏ background-attachment: fixed để tránh lag */
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+     padding: 100px 20px;
+     min-height: 80vh;
+ }
+
+ /* --- LỚP 2: BẢNG THÔNG TIN --- */
+ .glass-panel {
+     background: rgba(255, 255, 255, 0.6); /* Giảm độ trong suốt, không dùng blur */
+     backdrop-filter: blur(10px); /* Bảng to này giữ lại xíu blur cũng ổn, nhưng giảm xuống 10px */
+     border: 1px solid rgba(255, 255, 255, 0.4);
+     border-radius: 25px;
+     padding: 50px 40px;
+     max-width: 1200px;
+     box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+     text-align: center;
+     color: #ffffff;
+     position: relative;
+     overflow: hidden;
+     margin-top: 50px;
+ }
+
+ .glass-panel h2 {
+     color: #ff8c00;
+     font-size: 42px;
+     font-family: 'Times New Roman', Times, serif;
+     font-weight: bold;
+     margin-bottom: 25px;
+     text-transform: none;
+     text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+ }
+
+ .glass-panel p {
+     font-size: 18px;
+     line-height: 1.8;
+     font-family: 'Times New Roman', Times, serif;
+     margin-bottom: 20px;
+     font-weight: 500;
+     color: #2C3947;
+     /* Bỏ text-shadow */
+ }
+
+ @media (max-width: 768px) {
+     .glass-panel {
+         padding: 30px 20px;
+     }
+     .glass-panel h2 {
+         font-size: 32px;
+     }
+     .glass-panel p {
+         font-size: 16px;
+     }
+ }
